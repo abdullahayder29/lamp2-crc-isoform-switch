@@ -1,0 +1,5 @@
+data/raw/*
+!data/raw/lamp2_probe_map.tsv
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

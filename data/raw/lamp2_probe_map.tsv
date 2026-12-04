@@ -1,0 +1,9 @@
+platform	probe	isoform
+affy_hg_u133_plus_2	200821_at	LAMP2B,other
+affy_hg_u133_plus_2	203041_s_at	LAMP2A,LAMP2B,other
+affy_hg_u133_plus_2	203042_at	LAMP2A,LAMP2B,other
+affy_hg_u133_plus_2	226671_at	LAMP2A,other
+affy_hugene_1_0_st_v1	8174779	LAMP2A,LAMP2B,LAMP2C,other
+agilent_wholegenome_4x44k_v2	A_23_P416608	LAMP2B,other
+agilent_wholegenome_4x44k_v2	A_24_P396231	LAMP2A,other
+agilent_wholegenome_4x44k_v2	A_33_P3410409	LAMP2A,LAMP2B,LAMP2C,other

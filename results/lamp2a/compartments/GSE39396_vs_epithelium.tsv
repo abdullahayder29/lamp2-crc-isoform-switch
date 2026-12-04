@@ -1,0 +1,4 @@
+compartment	pairs	median_diff_vs_epith	n_higher	p_paired_t
+endothelial (CD31+)	6	0.1059279212607851	3	0.7426695511412548
+fibroblasts (FAP+)	6	0.35493311912452996	4	0.5449298145568929
+leukocytes (CD45+)	6	-0.23320982177420502	3	0.5034764409266355

@@ -1,0 +1,14 @@
+{
+  "title": "LAMP2 isoform switching in colorectal cancer: code and results",
+  "upload_type": "software",
+  "description": "Code and result tables for a computational study showing that colorectal cancer shifts LAMP2 splicing from the chaperone-mediated autophagy receptor LAMP2A toward LAMP2B in a WNT-linked manner, and that three common computational proxies for CMA do not track experimental CMA. All analyses use public data.",
+  "creators": [
+    {
+      "name": "Flaih, Abdullah Hayder",
+      "affiliation": "Department of Biology, College of Sciences, Salahaddin University-Erbil, Erbil, Iraq",
+      "orcid": "0009-0000-9003-7840"
+    }
+  ],
+  "license": "MIT",
+  "keywords": ["chaperone-mediated autophagy", "LAMP2", "alternative splicing", "colorectal cancer", "WNT signalling", "bioinformatics"]
+}

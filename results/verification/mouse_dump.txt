@@ -1,0 +1,295 @@
+﻿SRP056447 20 runs
+SRP226828 24 runs
+SRP187419 44 runs
+ERP014176 20 runs
+SRP044220 18 runs
+SRP106321 8 runs
+SRP165219 6 runs
+ERP113260 18 runs
+SRP105299 60 runs
+SRP114695 15 runs
+SRP108279 6 runs
+srav1m samples with Lamp2 A/B junction reads: 259609 | found junctions: [(37834483, 38424266), (38147379, 38424266), (38154083, 38424266), (38217151, 38424266), (38245859, 38424266), (38297127, 38424266), (38304787, 38424266), (38321877, 38424266)]
+
+===== ERP014176  (n=20, median A+B reads 50)
+            sample_title                                                                                               sample_attributes   A   B  B_share
+rail_id                                                                                                                                                  
+217203   E-MTAB-4178:DH5  Alias;;E-MTAB-4178:DH5|Broker name;;ArrayExpress|Description;;Protocols: about 1cm of small intestinal tissue   64  13    0.169
+217217   E-MTAB-4178:DH5  Alias;;E-MTAB-4178:DH5|Broker name;;ArrayExpress|Description;;Protocols: about 1cm of small intestinal tissue   58  19    0.247
+434310   E-MTAB-4178:DH1  Alias;;E-MTAB-4178:DH1|Broker name;;ArrayExpress|Description;;Protocols: about 1cm of small intestinal tissue   32  15    0.319
+434314   E-MTAB-4178:DH1  Alias;;E-MTAB-4178:DH1|Broker name;;ArrayExpress|Description;;Protocols: about 1cm of small intestinal tissue   45   5    0.100
+434318   E-MTAB-4178:DH1  Alias;;E-MTAB-4178:DH1|Broker name;;ArrayExpress|Description;;Protocols: about 1cm of small intestinal tissue   29  17    0.370
+434322   E-MTAB-4178:DH1  Alias;;E-MTAB-4178:DH1|Broker name;;ArrayExpress|Description;;Protocols: about 1cm of small intestinal tissue   37  14    0.275
+434326   E-MTAB-4178:DH2  Alias;;E-MTAB-4178:DH2|Broker name;;ArrayExpress|Description;;Protocols: about 1cm of small intestinal tissue   40  15    0.273
+434330   E-MTAB-4178:DH2  Alias;;E-MTAB-4178:DH2|Broker name;;ArrayExpress|Description;;Protocols: about 1cm of small intestinal tissue   37   9    0.196
+434334   E-MTAB-4178:DH2  Alias;;E-MTAB-4178:DH2|Broker name;;ArrayExpress|Description;;Protocols: about 1cm of small intestinal tissue   44  10    0.185
+434338   E-MTAB-4178:DH2  Alias;;E-MTAB-4178:DH2|Broker name;;ArrayExpress|Description;;Protocols: about 1cm of small intestinal tissue   41  15    0.268
+434342   E-MTAB-4178:DH3  Alias;;E-MTAB-4178:DH3|Broker name;;ArrayExpress|Description;;Protocols: about 1cm of small intestinal tissue   26  12    0.316
+434370   E-MTAB-4178:DH3  Alias;;E-MTAB-4178:DH3|Broker name;;ArrayExpress|Description;;Protocols: about 1cm of small intestinal tissue   33  10    0.233
+434375   E-MTAB-4178:DH3  Alias;;E-MTAB-4178:DH3|Broker name;;ArrayExpress|Description;;Protocols: about 1cm of small intestinal tissue   35   9    0.205
+434378   E-MTAB-4178:DH3  Alias;;E-MTAB-4178:DH3|Broker name;;ArrayExpress|Description;;Protocols: about 1cm of small intestinal tissue   30  12    0.286
+434382   E-MTAB-4178:DH4  Alias;;E-MTAB-4178:DH4|Broker name;;ArrayExpress|Description;;Protocols: about 1cm of small intestinal tissue   35  11    0.239
+434386   E-MTAB-4178:DH4  Alias;;E-MTAB-4178:DH4|Broker name;;ArrayExpress|Description;;Protocols: about 1cm of small intestinal tissue   45   4    0.082
+434390   E-MTAB-4178:DH4  Alias;;E-MTAB-4178:DH4|Broker name;;ArrayExpress|Description;;Protocols: about 1cm of small intestinal tissue   32  14    0.304
+434394   E-MTAB-4178:DH4  Alias;;E-MTAB-4178:DH4|Broker name;;ArrayExpress|Description;;Protocols: about 1cm of small intestinal tissue   41   9    0.180
+434398   E-MTAB-4178:DH5  Alias;;E-MTAB-4178:DH5|Broker name;;ArrayExpress|Description;;Protocols: about 1cm of small intestinal tissue   59  20    0.253
+434402   E-MTAB-4178:DH5  Alias;;E-MTAB-4178:DH5|Broker name;;ArrayExpress|Description;;Protocols: about 1cm of small intestinal tissue   73  18    0.198
+
+===== ERP113260  (n=18, median A+B reads 126)
+                       sample_title                                                                                               sample_attributes    A    B  B_share
+rail_id                                                                                                                                                               
+333382   E-MTAB-7546:RVARBCL 244682  age;;12|alias;;E-MTAB-7546:RVARBCL 244682|broker name;;ArrayExpress|disease;;intestinal cancer|ENA checklist;;   91   60    0.397
+333386   E-MTAB-7546:RVARBCL 244691  age;;12|alias;;E-MTAB-7546:RVARBCL 244691|broker name;;ArrayExpress|disease;;intestinal cancer|ENA checklist;;   90   51    0.362
+333390   E-MTAB-7546:RVARBCL 244694  age;;12|alias;;E-MTAB-7546:RVARBCL 244694|broker name;;ArrayExpress|disease;;intestinal cancer|ENA checklist;;   83   42    0.336
+333394   E-MTAB-7546:RVARBCL 243937  age;;12|Alias;;E-MTAB-7546:RVARBCL 243937|Broker name;;ArrayExpress|Description;;Protocols: Small intestine of  108   30    0.217
+333398   E-MTAB-7546:RVARBCL 243938  age;;12|alias;;E-MTAB-7546:RVARBCL 243938|broker name;;ArrayExpress|disease;;intestinal cancer|ENA checklist;;   96   37    0.278
+333402   E-MTAB-7546:RVARBCL 243941  age;;12|alias;;E-MTAB-7546:RVARBCL 243941|broker name;;ArrayExpress|disease;;intestinal cancer|ENA checklist;;   95   31    0.246
+333406   E-MTAB-7546:RVARBCL 240158  age;;10|alias;;E-MTAB-7546:RVARBCL 240158|broker name;;ArrayExpress|disease;;normal|ENA checklist;;ERC000011|g  352  108    0.235
+333410   E-MTAB-7546:RVARBCL 229379  Alias;;E-MTAB-7546:RVARBCL 229379|Broker name;;ArrayExpress|Description;;Protocols: Small intestine of mice wa  105   20    0.160
+333414   E-MTAB-7546:RVARBCL 229378  age;;>10 weeks|alias;;E-MTAB-7546:RVARBCL 229378|broker name;;ArrayExpress|disease;;normal|ENA checklist;;ERC0  118   20    0.145
+333826    E-MTAB-7546:RVBAT RAZ8.1b  age;;12|alias;;E-MTAB-7546:RVBAT RAZ8.1b|broker name;;ArrayExpress|disease;;intestinal cancer|ENA checklist;;E   55   10    0.154
+333831    E-MTAB-7546:RVBAT RAZ8.1c  age;;12|alias;;E-MTAB-7546:RVBAT RAZ8.1c|broker name;;ArrayExpress|disease;;intestinal cancer|ENA checklist;;E   67   29    0.302
+333835    E-MTAB-7546:RVBAT RAZ7.2a  age;;6|Alias;;E-MTAB-7546:RVBAT RAZ7.2a|Broker name;;ArrayExpress|Description;;Protocols: Small intestine of m   75   11    0.128
+333839   E-MTAB-7546:RVBBBE RHU7.1e  age;;>10 weeks|alias;;E-MTAB-7546:RVBBBE RHU7.1e|broker name;;ArrayExpress|disease;;intestinal cancer|ENA chec   95   19    0.167
+333851      E-MTAB-7546:RMIN 244481  age;;9|alias;;E-MTAB-7546:RMIN 244481|broker name;;ArrayExpress|disease;;normal|ENA checklist;;ERC000011|genot   85   24    0.220
+333855      E-MTAB-7546:RMIN 244482  age;;9|Alias;;E-MTAB-7546:RMIN 244482|Broker name;;ArrayExpress|Description;;Protocols: Small intestine of mic   98   15    0.133
+667684   E-MTAB-7546:RVBBBE RHU7.2f  age;;11|alias;;E-MTAB-7546:RVBBBE RHU7.2f|broker name;;ArrayExpress|disease;;intestinal cancer|ENA checklist;;  120   14    0.104
+667692   E-MTAB-7546:RVBBBE RHU7.2h  age;;11|alias;;E-MTAB-7546:RVBBBE RHU7.2h|broker name;;ArrayExpress|disease;;intestinal cancer|ENA checklist;;  109   28    0.204
+667716      E-MTAB-7546:RMIN 244483  age;;9|Alias;;E-MTAB-7546:RMIN 244483|Broker name;;ArrayExpress|Description;;Protocols: Small intestine of mic   96   19    0.165
+
+===== SRP044220  (n=18, median A+B reads 170)
+        sample_title                                                                                               sample_attributes    A    B  B_share
+rail_id                                                                                                                                                
+337283          WT 1  genotype/variation;;Wild type|source_name;;WT small intestinal crypts|strain background;;C57BL/6|tissue;;Small   73   23    0.240
+337286          WT 2  genotype/variation;;Wild type|source_name;;WT small intestinal crypts|strain background;;C57BL/6|tissue;;Small   87   28    0.243
+337290          WT 3  genotype/variation;;Wild type|source_name;;WT small intestinal crypts|strain background;;C57BL/6|tissue;;Small  134   31    0.188
+337295         Rad-2  genotype/variation;;Rad21+/-|source_name;;Rad21+/- small intestinal crypts|strain background;;C57BL/6|tissue;;  122   54    0.307
+337298         Rad-3  genotype/variation;;Rad21+/-|source_name;;Rad21+/- small intestinal crypts|strain background;;C57BL/6|tissue;;   90   59    0.396
+337302         Rad-4  genotype/variation;;Rad21+/-|source_name;;Rad21+/- small intestinal crypts|strain background;;C57BL/6|tissue;;   83   61    0.424
+337306         Min 1  genotype/variation;;Apc min/+|source_name;;Apc Min small intestinal crypts|strain background;;C57BL/6|tissue;;   85   29    0.254
+337310         Min 2  genotype/variation;;Apc min/+|source_name;;Apc Min small intestinal crypts|strain background;;C57BL/6|tissue;;  105   23    0.180
+337314         Min 3  genotype/variation;;Apc min/+|source_name;;Apc Min small intestinal crypts|strain background;;C57BL/6|tissue;;   95   19    0.167
+337318         Ade 1  genotype/variation;;Apc min/+|source_name;;Apc Min small intestinal adenoma|strain background;;C57BL/6|tissue;  205  138    0.402
+674692         Ade 2  genotype/variation;;Apc min/+|source_name;;Apc Min small intestinal adenoma|strain background;;C57BL/6|tissue;  267  151    0.361
+674700         Ade 3  genotype/variation;;Apc min/+|source_name;;Apc Min small intestinal adenoma|strain background;;C57BL/6|tissue;  303  127    0.295
+674708         DHS-2  genotype/variation;;Apc min/+ Rad21+/-|source_name;;Apc Min Rad21+/- double mutant small intestinal crypts|str  143   49    0.255
+674716         DHS-3  genotype/variation;;Apc min/+ Rad21+/-|source_name;;Apc Min Rad21+/- double mutant small intestinal crypts|str  164   72    0.305
+674724         DHS-4  genotype/variation;;Apc min/+ Rad21+/-|source_name;;Apc Min Rad21+/- double mutant small intestinal crypts|str  113   39    0.257
+674732         DSA-1  genotype/variation;;Apc min/+ Rad21+/-|source_name;;Apc Min Rad21+/- double mutant small intestinal adenomas|s  534  484    0.475
+674740         DSA-2  genotype/variation;;Apc min/+ Rad21+/-|source_name;;Apc Min Rad21+/- double mutant small intestinal adenomas|s  329  257    0.439
+674748         DSA-3  genotype/variation;;Apc min/+ Rad21+/-|source_name;;Apc Min Rad21+/- double mutant small intestinal adenomas|s  446  328    0.424
+
+===== SRP056447  (n=20, median A+B reads 292)
+                 sample_title                                                                      sample_attributes    A    B  B_share
+rail_id                                                                                                                                
+1802862        shAPC On Dox 1         dox treatment;;ON|genotype;;shAPC|source_name;;Colon Polyp|tissue;;Colon Polyp  615  471    0.434
+1802878        shAPC On Dox 2         dox treatment;;ON|genotype;;shAPC|source_name;;Colon Polyp|tissue;;Colon Polyp  400  331    0.453
+1802894        shAPC On Dox 3         dox treatment;;ON|genotype;;shAPC|source_name;;Colon Polyp|tissue;;Colon Polyp  255  282    0.525
+1802909        shAPC On Dox 4         dox treatment;;ON|genotype;;shAPC|source_name;;Colon Polyp|tissue;;Colon Polyp  259  241    0.482
+1803021   shAPC/Kras On Dox 1    dox treatment;;ON|genotype;;shAPC/Kras|source_name;;Colon Polyp|tissue;;Colon Polyp  258  149    0.366
+1803038   shAPC/Kras On Dox 2    dox treatment;;ON|genotype;;shAPC/Kras|source_name;;Colon Polyp|tissue;;Colon Polyp  160  150    0.484
+1803053   shAPC/Kras On Dox 3    dox treatment;;ON|genotype;;shAPC/Kras|source_name;;Colon Polyp|tissue;;Colon Polyp  152  175    0.535
+1803068   shAPC/Kras On Dox 4    dox treatment;;ON|genotype;;shAPC/Kras|source_name;;Colon Polyp|tissue;;Colon Polyp  123   60    0.328
+1803084  shAPC/Kras OFF DOX 1   dox treatment;;OFF|genotype;;shAPC/Kras|source_name;;Colon Polyp|tissue;;Colon Polyp  124  106    0.461
+1803100  shAPC/Kras OFF DOX 2   dox treatment;;OFF|genotype;;shAPC/Kras|source_name;;Colon Polyp|tissue;;Colon Polyp  153  137    0.472
+1803117  shAPC/Kras OFF DOX 3   dox treatment;;OFF|genotype;;shAPC/Kras|source_name;;Colon Polyp|tissue;;Colon Polyp  155   99    0.390
+1803132  shAPC/Kras OFF DOX 4   dox treatment;;OFF|genotype;;shAPC/Kras|source_name;;Colon Polyp|tissue;;Colon Polyp  161   83    0.340
+1803148       shAPC OFF DOX 1        dox treatment;;OFF|genotype;;shAPC|source_name;;Colon Polyp|tissue;;Colon Polyp  195  184    0.485
+1803163       shAPC OFF DOX 2        dox treatment;;OFF|genotype;;shAPC|source_name;;Colon Polyp|tissue;;Colon Polyp  214  157    0.423
+1803274       shAPC OFF DOX 3        dox treatment;;OFF|genotype;;shAPC|source_name;;Colon Polyp|tissue;;Colon Polyp  142  153    0.519
+1803291       shAPC OFF DOX 4        dox treatment;;OFF|genotype;;shAPC|source_name;;Colon Polyp|tissue;;Colon Polyp  143  123    0.462
+1803308    shRenilla On Dox 1   dox treatment;;ON|genotype;;shRenilla|source_name;;Colon Mucosa|tissue;;Colon Mucosa   90   70    0.438
+1803323    shRenilla On Dox 2   dox treatment;;ON|genotype;;shRenilla|source_name;;Colon Mucosa|tissue;;Colon Mucosa   83   54    0.394
+1803341   shRenilla OFF Dox 1  dox treatment;;OFF|genotype;;shRenilla|source_name;;Colon Mucosa|tissue;;Colon Mucosa   77   74    0.490
+1803357   shRenilla OFF Dox 2  dox treatment;;OFF|genotype;;shRenilla|source_name;;Colon Mucosa|tissue;;Colon Mucosa   75   63    0.457
+
+===== SRP105299  (n=60, median A+B reads 46)
+        sample_title                                                                                               sample_attributes   A   B  B_share
+rail_id                                                                                                                                              
+967351            A6  culture condition;;ENR media|genotype/variation;;APC flox/flox (WT)|source_name;;Intestinal organoid|strain;;C  27  19    0.413
+967375       A1_plus  culture condition;;EN media|genotype/variation;;Apc delta/delta (Apc)|source_name;;Intestinal organoid|strain;  25  20    0.444
+967430       A1_plus  culture condition;;EN media|genotype/variation;;Apc delta/delta (Apc)|source_name;;Intestinal organoid|strain;  23  33    0.589
+967438       A2_plus  culture condition;;EN media|genotype/variation;;Apc delta/delta (Apc)|source_name;;Intestinal organoid|strain;  23  31    0.574
+967447       A2_plus  culture condition;;EN media|genotype/variation;;Apc delta/delta (Apc)|source_name;;Intestinal organoid|strain;  36  44    0.550
+967463       A2_plus  culture condition;;EN media|genotype/variation;;Apc delta/delta (Apc)|source_name;;Intestinal organoid|strain;  28  34    0.548
+967470       A5_plus  culture condition;;EN media|genotype/variation;;Apc delta/delta (Apc)|source_name;;Intestinal organoid|strain;  36  37    0.507
+967478       A5_plus  culture condition;;EN media|genotype/variation;;Apc delta/delta (Apc)|source_name;;Intestinal organoid|strain;  42  36    0.462
+967487       A5_plus  culture condition;;EN media|genotype/variation;;Apc delta/delta (Apc)|source_name;;Intestinal organoid|strain;  23  47    0.671
+967759          LIPO  culture condition;;ENR media|genotype/variation;;Dox naive (WT)|source_name;;Intestinal organoid|strain;;C57B6  26  12    0.316
+967815          LIPO  culture condition;;ENR media|genotype/variation;;Dox naive (WT)|source_name;;Intestinal organoid|strain;;C57B6  30  15    0.333
+967823          LIPO  culture condition;;ENR media|genotype/variation;;Dox naive (WT)|source_name;;Intestinal organoid|strain;;C57B6  29  17    0.370
+967831          LIPO  culture condition;;ENR media|genotype/variation;;Dox naive (WT)|source_name;;Intestinal organoid|strain;;C57B6  24  15    0.385
+967838         NAIVE  culture condition;;ENR media|genotype/variation;;Dox naive (WT)|source_name;;Intestinal organoid|strain;;C57B6  23  17    0.425
+967846         NAIVE  culture condition;;ENR media|genotype/variation;;Dox naive (WT)|source_name;;Intestinal organoid|strain;;C57B6  30  17    0.362
+967855         NAIVE  culture condition;;ENR media|genotype/variation;;Dox naive (WT)|source_name;;Intestinal organoid|strain;;C57B6  27  18    0.400
+1934361           A1  culture condition;;ENR media|genotype/variation;;APC flox/flox (WT)|source_name;;Intestinal organoid|strain;;C  37  27    0.422
+1934377           A1  culture condition;;ENR media|genotype/variation;;APC flox/flox (WT)|source_name;;Intestinal organoid|strain;;C  42  23    0.354
+1934392           A1  culture condition;;ENR media|genotype/variation;;APC flox/flox (WT)|source_name;;Intestinal organoid|strain;;C  43  12    0.218
+1934409           A1  culture condition;;ENR media|genotype/variation;;APC flox/flox (WT)|source_name;;Intestinal organoid|strain;;C  34  12    0.261
+1934425           A2  culture condition;;ENR media|genotype/variation;;APC flox/flox (WT)|source_name;;Intestinal organoid|strain;;C  23   8    0.258
+1934441           A2  culture condition;;ENR media|genotype/variation;;APC flox/flox (WT)|source_name;;Intestinal organoid|strain;;C  28  13    0.317
+1934457           A2  culture condition;;ENR media|genotype/variation;;APC flox/flox (WT)|source_name;;Intestinal organoid|strain;;C  20  15    0.429
+1934474           A2  culture condition;;ENR media|genotype/variation;;APC flox/flox (WT)|source_name;;Intestinal organoid|strain;;C  20  22    0.524
+1934489           A5  culture condition;;ENR media|genotype/variation;;APC flox/flox (WT)|source_name;;Intestinal organoid|strain;;C  28  16    0.364
+1934601           A5  culture condition;;ENR media|genotype/variation;;APC flox/flox (WT)|source_name;;Intestinal organoid|strain;;C  18  25    0.581
+1934617           A5  culture condition;;ENR media|genotype/variation;;APC flox/flox (WT)|source_name;;Intestinal organoid|strain;;C  32  16    0.333
+1934633           A5  culture condition;;ENR media|genotype/variation;;APC flox/flox (WT)|source_name;;Intestinal organoid|strain;;C  28  14    0.333
+1934650           A6  culture condition;;ENR media|genotype/variation;;APC flox/flox (WT)|source_name;;Intestinal organoid|strain;;C  29  16    0.356
+1934666           A6  culture condition;;ENR media|genotype/variation;;APC flox/flox (WT)|source_name;;Intestinal organoid|strain;;C  35  12    0.255
+1934683           A6  culture condition;;ENR media|genotype/variation;;APC flox/flox (WT)|source_name;;Intestinal organoid|strain;;C  35  17    0.327
+1934712      A1_plus  culture condition;;EN media|genotype/variation;;Apc delta/delta (Apc)|source_name;;Intestinal organoid|strain;  22  34    0.607
+1934729      A1_plus  culture condition;;EN media|genotype/variation;;Apc delta/delta (Apc)|source_name;;Intestinal organoid|strain;  18  35    0.660
+1934905      A2_plus  culture condition;;EN media|genotype/variation;;Apc delta/delta (Apc)|source_name;;Intestinal organoid|strain;  40  35    0.467
+1934984      A5_plus  culture condition;;EN media|genotype/variation;;Apc delta/delta (Apc)|source_name;;Intestinal organoid|strain;  34  38    0.528
+1935003      A6_plus  culture condition;;EN media|genotype/variation;;Apc delta/delta (Apc)|source_name;;Intestinal organoid|strain;  50  36    0.419
+1935115      A6_plus  culture condition;;EN media|genotype/variation;;Apc delta/delta (Apc)|source_name;;Intestinal organoid|strain;  31  53    0.631
+1935131      A6_plus  culture condition;;EN media|genotype/variation;;Apc delta/delta (Apc)|source_name;;Intestinal organoid|strain;  34  57    0.626
+1935146      A6_plus  culture condition;;EN media|genotype/variation;;Apc delta/delta (Apc)|source_name;;Intestinal organoid|strain;  38  41    0.519
+1935161        EN15d  culture condition;;EN media|genotype/variation;;Ptprk-Rspo3 (P-Rspo3)|source_name;;Intestinal organoid|strain;  24  19    0.442
+1935177        EN15d  culture condition;;EN media|genotype/variation;;Ptprk-Rspo3 (P-Rspo3)|source_name;;Intestinal organoid|strain;  21  21    0.500
+1935192        EN15d  culture condition;;EN media|genotype/variation;;Ptprk-Rspo3 (P-Rspo3)|source_name;;Intestinal organoid|strain;  24  21    0.467
+1935209        EN15d  culture condition;;EN media|genotype/variation;;Ptprk-Rspo3 (P-Rspo3)|source_name;;Intestinal organoid|strain;  20  16    0.444
+1935224         EN4d  culture condition;;EN media|genotype/variation;;Ptprk-Rspo3 (P-Rspo3)|source_name;;Intestinal organoid|strain;  25  17    0.405
+1935241         EN4d  culture condition;;EN media|genotype/variation;;Ptprk-Rspo3 (P-Rspo3)|source_name;;Intestinal organoid|strain;  27  21    0.438
+1935257         EN4d  culture condition;;EN media|genotype/variation;;Ptprk-Rspo3 (P-Rspo3)|source_name;;Intestinal organoid|strain;  37  20    0.351
+1935369         EN4d  culture condition;;EN media|genotype/variation;;Ptprk-Rspo3 (P-Rspo3)|source_name;;Intestinal organoid|strain;  23  18    0.439
+1935386         EN_M  culture condition;;EN media|genotype/variation;;Ptprk-Rspo3 (P-Rspo3)|source_name;;Intestinal organoid|strain;  31  16    0.340
+1935401         EN_M  culture condition;;EN media|genotype/variation;;Ptprk-Rspo3 (P-Rspo3)|source_name;;Intestinal organoid|strain;  22  19    0.463
+1935416         EN_M  culture condition;;EN media|genotype/variation;;Ptprk-Rspo3 (P-Rspo3)|source_name;;Intestinal organoid|strain;  27  11    0.289
+1935432         EN_M  culture condition;;EN media|genotype/variation;;Ptprk-Rspo3 (P-Rspo3)|source_name;;Intestinal organoid|strain;  21  19    0.475
+1935450         EN_F  culture condition;;EN media|genotype/variation;;Ptprk-Rspo3 (P-Rspo3)|source_name;;Intestinal organoid|strain;  38  12    0.240
+1935464         EN_F  culture condition;;EN media|genotype/variation;;Ptprk-Rspo3 (P-Rspo3)|source_name;;Intestinal organoid|strain;  41  21    0.339
+1935482         EN_F  culture condition;;EN media|genotype/variation;;Ptprk-Rspo3 (P-Rspo3)|source_name;;Intestinal organoid|strain;  26  24    0.480
+1935497         EN_F  culture condition;;EN media|genotype/variation;;Ptprk-Rspo3 (P-Rspo3)|source_name;;Intestinal organoid|strain;  33  15    0.312
+1935720        NAIVE  culture condition;;ENR media|genotype/variation;;Dox naive (WT)|source_name;;Intestinal organoid|strain;;C57B6  26  17    0.395
+1935737      NAIVE_F  culture condition;;EN media|genotype/variation;;Ptprk-Rspo3 (P-Rspo3)|source_name;;Intestinal organoid|strain;  18  12    0.400
+1935754      NAIVE_F  culture condition;;EN media|genotype/variation;;Ptprk-Rspo3 (P-Rspo3)|source_name;;Intestinal organoid|strain;  22  15    0.405
+1935772      NAIVE_F  culture condition;;EN media|genotype/variation;;Ptprk-Rspo3 (P-Rspo3)|source_name;;Intestinal organoid|strain;  24  10    0.294
+1937418      NAIVE_F  culture condition;;EN media|genotype/variation;;Ptprk-Rspo3 (P-Rspo3)|source_name;;Intestinal organoid|strain;  27  11    0.289
+
+===== SRP106321  (n=8, median A+B reads 190)
+                                                sample_title                                                                   sample_attributes   A    B  B_share
+rail_id                                                                                                                                                           
+2821811         non-adenoma colon tissue from ApcMin/+ mouse       genotype;;ApcMin/+|source_name;;colon tissue|strain;;C57BL/6J|treatment;;none  13   33    0.717
+2821843                  colon adenoma 1 from ApcMin/+ mouse      genotype;;ApcMin/+|source_name;;colon adenoma|strain;;C57BL/6J|treatment;;none  82  186    0.694
+2821874                  colon adenoma 2 from ApcMin/+ mouse      genotype;;ApcMin/+|source_name;;colon adenoma|strain;;C57BL/6J|treatment;;none  87  193    0.689
+2821906                  colon adenoma 3 from ApcMin/+ mouse      genotype;;ApcMin/+|source_name;;colon adenoma|strain;;C57BL/6J|treatment;;none  76  165    0.685
+2821940  non-adenoma colon tissue from AOM/DSS-treated mouse   genotype;;wild-type|source_name;;colon tissue|strain;;C57BL/6J|treatment;;AOM/DSS  24   26    0.520
+2822164           colon adenoma 1 from AOM/DSS-treated mouse  genotype;;wild-type|source_name;;colon adenoma|strain;;C57BL/6J|treatment;;AOM/DSS  59  149    0.716
+2822196           colon adenoma 2 from AOM/DSS-treated mouse  genotype;;wild-type|source_name;;colon adenoma|strain;;C57BL/6J|treatment;;AOM/DSS  55  106    0.658
+2822229           colon adenoma 3 from AOM/DSS-treated mouse  genotype;;wild-type|source_name;;colon adenoma|strain;;C57BL/6J|treatment;;AOM/DSS  60  111    0.649
+
+===== SRP108279  (n=6, median A+B reads 63)
+                           sample_title                                                                                               sample_attributes   A   B  B_share
+rail_id                                                                                                                                                                 
+1926460  WT-1 Small intestinal organoid  age;;mouse: 20 weeks / 7 days after 4-OHT treatment|genotype;;Vil-Cre-ERT2|source_name;;Small intestinal organ  12  16    0.571
+1926476  WT-2 Small intestinal organoid  age;;mouse: 20 weeks / 7 days after 4-OHT treatment|genotype;;Vil-Cre-ERT2|source_name;;Small intestinal organ  44  41    0.482
+1926492  WT-3 Small intestinal organoid  age;;mouse: 20 weeks / 7 days after 4-OHT treatment|genotype;;Vil-Cre-ERT2|source_name;;Small intestinal organ  27  37    0.578
+1926508  KO-1 Small intestinal organoid  age;;mouse: 20 weeks / 7 days after 4-OHT treatment|genotype;;Vil-Cre-ERT2; AP4deltaIEC|source_name;;Small int  33  29    0.468
+1926526  KO-2 Small intestinal organoid  age;;mouse: 20 weeks / 7 days after 4-OHT treatment|genotype;;Vil-Cre-ERT2; AP4deltaIEC|source_name;;Small int  29  36    0.554
+3853072  KO-3 Small intestinal organoid  age;;mouse: 20 weeks / 7 days after 4-OHT treatment|genotype;;Vil-Cre-ERT2; AP4deltaIEC|source_name;;Small int  16  20    0.556
+
+===== SRP114695  (n=15, median A+B reads 18)
+            sample_title                                                                                               sample_attributes   A   B  B_share
+rail_id                                                                                                                                                  
+3329716        Control_0         genotype/variation;;control mouse|source_name;;jejunal crypts|tissue;;jejunal crypts|treatment;;vehicle  24  19    0.442
+3329748        Control_1         genotype/variation;;control mouse|source_name;;jejunal crypts|tissue;;jejunal crypts|treatment;;vehicle  21  12    0.364
+3329780        Control_2         genotype/variation;;control mouse|source_name;;jejunal crypts|tissue;;jejunal crypts|treatment;;vehicle  28  22    0.440
+3329811         SmadKO_0  genotype/variation;;Smad4f/f;Villin-CreER(T2)|source_name;;jejunal crypts|tissue;;jejunal crypts|treatment;;ta   6   6    0.500
+3329841         SmadKO_0  genotype/variation;;Smad4f/f;Villin-CreER(T2)|source_name;;jejunal crypts|tissue;;jejunal crypts|treatment;;ta   7   6    0.462
+3330065         SmadKO_1  genotype/variation;;Smad4f/f;Villin-CreER(T2)|source_name;;jejunal crypts|tissue;;jejunal crypts|treatment;;ta   4   5    0.556
+3330096         SmadKO_1  genotype/variation;;Smad4f/f;Villin-CreER(T2)|source_name;;jejunal crypts|tissue;;jejunal crypts|treatment;;ta   8  13    0.619
+3330131         SmadKO_2  genotype/variation;;Smad4f/f;Villin-CreER(T2)|source_name;;jejunal crypts|tissue;;jejunal crypts|treatment;;ta  15  15    0.500
+3330164         SmadKO_2  genotype/variation;;Smad4f/f;Villin-CreER(T2)|source_name;;jejunal crypts|tissue;;jejunal crypts|treatment;;ta  14   9    0.391
+3330196  SmadKOBcatEx3_0  genotype/variation;;Smad4f/f; Ex3f/+;Villin-CreER(T2)|source_name;;jejunal crypts|tissue;;jejunal crypts|treat  10   8    0.444
+3330227  SmadKOBcatEx3_0  genotype/variation;;Smad4f/f; Ex3f/+;Villin-CreER(T2)|source_name;;jejunal crypts|tissue;;jejunal crypts|treat   7   4    0.364
+3330258  SmadKOBcatEx3_1  genotype/variation;;Smad4f/f; Ex3f/+;Villin-CreER(T2)|source_name;;jejunal crypts|tissue;;jejunal crypts|treat  12   7    0.368
+3330290  SmadKOBcatEx3_1  genotype/variation;;Smad4f/f; Ex3f/+;Villin-CreER(T2)|source_name;;jejunal crypts|tissue;;jejunal crypts|treat  11   6    0.353
+3330323  SmadKOBcatEx3_2  genotype/variation;;Smad4f/f; Ex3f/+;Villin-CreER(T2)|source_name;;jejunal crypts|tissue;;jejunal crypts|treat   7   8    0.533
+3330356  SmadKOBcatEx3_2  genotype/variation;;Smad4f/f; Ex3f/+;Villin-CreER(T2)|source_name;;jejunal crypts|tissue;;jejunal crypts|treat   9   7    0.438
+
+===== SRP165219  (n=6, median A+B reads 178)
+                               sample_title                                                                                               sample_attributes   A    B  B_share
+rail_id                                                                                                                                                                      
+3803252  NEBNext07: Apc1322T adenomas rep 1  age;;100-120 days|genotype;;Apc1322T/+|source_name;;inestinal adenomas|strain;;C57BL/6J|tissue extraction meth  92  122    0.570
+3803283  NEBNext08: Apc1322T adenomas rep 2  age;;100-120 days|genotype;;Apc1322T/+|source_name;;inestinal adenomas|strain;;C57BL/6J|tissue extraction meth  59   74    0.556
+3803318  NEBNext09: Apc1322T adenomas rep 3  age;;100-120 days|genotype;;Apc1322T/+|source_name;;inestinal adenomas|strain;;C57BL/6J|tissue extraction meth  58   65    0.528
+3803350    NEBNext10: ApcMin adenomas rep 1  age;;100-120 days|genotype;;ApcMin/+|source_name;;inestinal adenomas|strain;;C57BL/6J|tissue extraction method  81  152    0.652
+3803383    NEBNext11: ApcMin adenomas rep 2  age;;100-120 days|genotype;;ApcMin/+|source_name;;inestinal adenomas|strain;;C57BL/6J|tissue extraction method  53   88    0.624
+3803414    NEBNext12: ApcMin adenomas rep 3  age;;100-120 days|genotype;;ApcMin/+|source_name;;inestinal adenomas|strain;;C57BL/6J|tissue extraction method  95  134    0.585
+
+===== SRP187419  (n=44, median A+B reads 126)
+                                           sample_title                                                                                               sample_attributes    A    B  B_share
+rail_id                                                                                                                                                                                   
+3829023  TNKS inhibition in APC/CTNNB1 mutant organoids  age;;6-8 weeks|Biological_replicate;;Replicate 3|BioSampleModel;;Model organism or animal|dev_stage;;adult|Gen   71  161    0.694
+3829055  TNKS inhibition in APC/CTNNB1 mutant organoids  age;;6-8 weeks|Biological_replicate;;Replicate 3|BioSampleModel;;Model organism or animal|dev_stage;;adult|Gen   46  116    0.716
+3829279  TNKS inhibition in APC/CTNNB1 mutant organoids  age;;6-8 weeks|Biological_replicate;;Replicate 1|BioSampleModel;;Model organism or animal|dev_stage;;adult|Gen   41  100    0.709
+7653857  TNKS inhibition in APC/CTNNB1 mutant organoids  age;;6-8 weeks|Biological_replicate;;Replicate 4|BioSampleModel;;Model organism or animal|dev_stage;;adult|Gen  122   71    0.368
+7653920  TNKS inhibition in APC/CTNNB1 mutant organoids  age;;6-8 weeks|Biological_replicate;;Replicate 3|BioSampleModel;;Model organism or animal|dev_stage;;adult|Gen  174   67    0.278
+7653986  TNKS inhibition in APC/CTNNB1 mutant organoids  age;;6-8 weeks|Biological_replicate;;Replicate 4|BioSampleModel;;Model organism or animal|dev_stage;;adult|Gen   34   60    0.638
+7654434  TNKS inhibition in APC/CTNNB1 mutant organoids  age;;6-8 weeks|Biological_replicate;;Replicate 3|BioSampleModel;;Model organism or animal|dev_stage;;adult|Gen   46   44    0.489
+7654499  TNKS inhibition in APC/CTNNB1 mutant organoids  age;;6-8 weeks|Biological_replicate;;Replicate 2|BioSampleModel;;Model organism or animal|dev_stage;;adult|Gen   73   88    0.547
+7654562  TNKS inhibition in APC/CTNNB1 mutant organoids  age;;6-8 weeks|Biological_replicate;;Replicate 1|BioSampleModel;;Model organism or animal|dev_stage;;adult|Gen   28   52    0.650
+7654628  TNKS inhibition in APC/CTNNB1 mutant organoids  age;;6-8 weeks|Biological_replicate;;Replicate 4|BioSampleModel;;Model organism or animal|dev_stage;;adult|Gen   71   83    0.539
+7654694  TNKS inhibition in APC/CTNNB1 mutant organoids  age;;6-8 weeks|Biological_replicate;;Replicate 3|BioSampleModel;;Model organism or animal|dev_stage;;adult|Gen   48   67    0.583
+7654756  TNKS inhibition in APC/CTNNB1 mutant organoids  age;;6-8 weeks|Biological_replicate;;Replicate 2|BioSampleModel;;Model organism or animal|dev_stage;;adult|Gen  126   68    0.351
+7654820  TNKS inhibition in APC/CTNNB1 mutant organoids  age;;6-8 weeks|Biological_replicate;;Replicate 1|BioSampleModel;;Model organism or animal|dev_stage;;adult|Gen  133   72    0.351
+7654883  TNKS inhibition in APC/CTNNB1 mutant organoids  age;;6-8 weeks|Biological_replicate;;Replicate 2|BioSampleModel;;Model organism or animal|dev_stage;;adult|Gen   71   94    0.570
+7654945  TNKS inhibition in APC/CTNNB1 mutant organoids  age;;6-8 weeks|Biological_replicate;;Replicate 1|BioSampleModel;;Model organism or animal|dev_stage;;adult|Gen   68  102    0.600
+7655010  TNKS inhibition in APC/CTNNB1 mutant organoids  age;;6-8 weeks|Biological_replicate;;Replicate 3|BioSampleModel;;Model organism or animal|dev_stage;;adult|Gen    9   71    0.888
+7655458  TNKS inhibition in APC/CTNNB1 mutant organoids  age;;6-8 weeks|Biological_replicate;;Replicate 2|BioSampleModel;;Model organism or animal|dev_stage;;adult|Gen   59  111    0.653
+7655524  TNKS inhibition in APC/CTNNB1 mutant organoids  age;;6-8 weeks|Biological_replicate;;Replicate 3|BioSampleModel;;Model organism or animal|dev_stage;;adult|Gen   99   59    0.373
+7655588  TNKS inhibition in APC/CTNNB1 mutant organoids  age;;6-8 weeks|Biological_replicate;;Replicate 2|BioSampleModel;;Model organism or animal|dev_stage;;adult|Gen  130   49    0.274
+7655653  TNKS inhibition in APC/CTNNB1 mutant organoids  age;;6-8 weeks|Biological_replicate;;Replicate 1|BioSampleModel;;Model organism or animal|dev_stage;;adult|Gen   91   53    0.368
+7655717  TNKS inhibition in APC/CTNNB1 mutant organoids  age;;6-8 weeks|Biological_replicate;;Replicate 3|BioSampleModel;;Model organism or animal|dev_stage;;adult|Gen   59  135    0.696
+7655781  TNKS inhibition in APC/CTNNB1 mutant organoids  age;;6-8 weeks|Biological_replicate;;Replicate 2|BioSampleModel;;Model organism or animal|dev_stage;;adult|Gen   39   69    0.639
+7655846  TNKS inhibition in APC/CTNNB1 mutant organoids  age;;6-8 weeks|Biological_replicate;;Replicate 1|BioSampleModel;;Model organism or animal|dev_stage;;adult|Gen   55   78    0.586
+7655910  TNKS inhibition in APC/CTNNB1 mutant organoids  age;;6-8 weeks|Biological_replicate;;Replicate 2|BioSampleModel;;Model organism or animal|dev_stage;;adult|Gen   46   34    0.425
+7655974  TNKS inhibition in APC/CTNNB1 mutant organoids  age;;6-8 weeks|Biological_replicate;;Replicate 1|BioSampleModel;;Model organism or animal|dev_stage;;adult|Gen   40   30    0.429
+7656036  TNKS inhibition in APC/CTNNB1 mutant organoids  age;;6-8 weeks|Biological_replicate;;Replicate 4|BioSampleModel;;Model organism or animal|dev_stage;;adult|Gen   21   42    0.667
+7656486  TNKS inhibition in APC/CTNNB1 mutant organoids  age;;6-8 weeks|Biological_replicate;;Replicate 3|BioSampleModel;;Model organism or animal|dev_stage;;adult|Gen   27   41    0.603
+7656550  TNKS inhibition in APC/CTNNB1 mutant organoids  age;;6-8 weeks|Biological_replicate;;Replicate 2|BioSampleModel;;Model organism or animal|dev_stage;;adult|Gen   18   43    0.705
+7656613  TNKS inhibition in APC/CTNNB1 mutant organoids  age;;6-8 weeks|Biological_replicate;;Replicate 1|BioSampleModel;;Model organism or animal|dev_stage;;adult|Gen   30   27    0.474
+7656677  TNKS inhibition in APC/CTNNB1 mutant organoids  age;;6-8 weeks|Biological_replicate;;Replicate 4|BioSampleModel;;Model organism or animal|dev_stage;;adult|Gen   31   61    0.663
+7656741  TNKS inhibition in APC/CTNNB1 mutant organoids  age;;6-8 weeks|Biological_replicate;;Replicate 3|BioSampleModel;;Model organism or animal|dev_stage;;adult|Gen   53   67    0.558
+7656804  TNKS inhibition in APC/CTNNB1 mutant organoids  age;;6-8 weeks|Biological_replicate;;Replicate 2|BioSampleModel;;Model organism or animal|dev_stage;;adult|Gen   25   48    0.658
+7656868  TNKS inhibition in APC/CTNNB1 mutant organoids  age;;6-8 weeks|Biological_replicate;;Replicate 1|BioSampleModel;;Model organism or animal|dev_stage;;adult|Gen   53   39    0.424
+7656929  TNKS inhibition in APC/CTNNB1 mutant organoids  age;;6-8 weeks|Biological_replicate;;Replicate 3|BioSampleModel;;Model organism or animal|dev_stage;;adult|Gen   22   75    0.773
+7656995  TNKS inhibition in APC/CTNNB1 mutant organoids  age;;6-8 weeks|Biological_replicate;;Replicate 1|BioSampleModel;;Model organism or animal|dev_stage;;adult|Gen   37   66    0.641
+7657059  TNKS inhibition in APC/CTNNB1 mutant organoids  age;;6-8 weeks|Biological_replicate;;Replicate 2|BioSampleModel;;Model organism or animal|dev_stage;;adult|Gen   29   57    0.663
+7657508  TNKS inhibition in APC/CTNNB1 mutant organoids  age;;6-8 weeks|Biological_replicate;;Replicate 3|BioSampleModel;;Model organism or animal|dev_stage;;adult|Gen   22   76    0.776
+7657570  TNKS inhibition in APC/CTNNB1 mutant organoids  age;;6-8 weeks|Biological_replicate;;Replicate 1|BioSampleModel;;Model organism or animal|dev_stage;;adult|Gen   15   39    0.722
+7657637  TNKS inhibition in APC/CTNNB1 mutant organoids  age;;6-8 weeks|Biological_replicate;;Replicate 2|BioSampleModel;;Model organism or animal|dev_stage;;adult|Gen   64  110    0.632
+7657701  TNKS inhibition in APC/CTNNB1 mutant organoids  age;;6-8 weeks|Biological_replicate;;Replicate 1|BioSampleModel;;Model organism or animal|dev_stage;;adult|Gen   57   85    0.599
+7657764  TNKS inhibition in APC/CTNNB1 mutant organoids  age;;6-8 weeks|Biological_replicate;;Replicate 2|BioSampleModel;;Model organism or animal|dev_stage;;adult|Gen   54  106    0.662
+7657828  TNKS inhibition in APC/CTNNB1 mutant organoids  age;;6-8 weeks|Biological_replicate;;Replicate 3|BioSampleModel;;Model organism or animal|dev_stage;;adult|Gen   39  117    0.750
+7657891  TNKS inhibition in APC/CTNNB1 mutant organoids  age;;6-8 weeks|Biological_replicate;;Replicate 1|BioSampleModel;;Model organism or animal|dev_stage;;adult|Gen   33   72    0.686
+7657953  TNKS inhibition in APC/CTNNB1 mutant organoids  age;;6-8 weeks|Biological_replicate;;Replicate 2|BioSampleModel;;Model organism or animal|dev_stage;;adult|Gen   47  106    0.693
+
+===== SRP226828  (n=24, median A+B reads 33)
+        sample_title                                                                                               sample_attributes   A   B  B_share
+rail_id                                                                                                                                              
+461846    APC-IL22_1  background strain;;C57BL6/J|genotype;;Apc Min/Min|pairs;;1|source_name;;Small intestine|tissue;;small intestin  18  38    0.679
+461850    APC-IL22_1  background strain;;C57BL6/J|genotype;;Apc Min/Min|pairs;;1|source_name;;Small intestine|tissue;;small intestin  18  40    0.690
+461855         APC_1  background strain;;C57BL6/J|genotype;;Apc Min/Min|pairs;;1|source_name;;Small intestine|tissue;;small intestin   8  30    0.789
+461859         APC_1  background strain;;C57BL6/J|genotype;;Apc Min/Min|pairs;;1|source_name;;Small intestine|tissue;;small intestin  11  38    0.776
+461895         APC_2  background strain;;C57BL6/J|genotype;;Apc Min/Min|pairs;;2|source_name;;Small intestine|tissue;;small intestin  10  35    0.778
+461899         APC_2  background strain;;C57BL6/J|genotype;;Apc Min/Min|pairs;;2|source_name;;Small intestine|tissue;;small intestin  11  39    0.780
+461903    APC-IL22_3  background strain;;C57BL6/J|genotype;;Apc Min/Min|pairs;;3|source_name;;Small intestine|tissue;;small intestin  20  58    0.744
+461907    APC-IL22_3  background strain;;C57BL6/J|genotype;;Apc Min/Min|pairs;;3|source_name;;Small intestine|tissue;;small intestin  18  56    0.757
+461915         APC_3  background strain;;C57BL6/J|genotype;;Apc Min/Min|pairs;;3|source_name;;Small intestine|tissue;;small intestin  10  39    0.796
+461927          WT_1  background strain;;C57BL6/J|genotype;;Wild type|pairs;;4|source_name;;Small intestine|tissue;;small intestinal   2  10    0.833
+461955          WT_1  background strain;;C57BL6/J|genotype;;Wild type|pairs;;4|source_name;;Small intestine|tissue;;small intestinal   7  15    0.682
+461959     WT-IL22_2  background strain;;C57BL6/J|genotype;;Wild type|pairs;;5|source_name;;Small intestine|tissue;;small intestinal  20   3    0.130
+461963     WT-IL22_2  background strain;;C57BL6/J|genotype;;Wild type|pairs;;5|source_name;;Small intestine|tissue;;small intestinal  19   2    0.095
+461967          WT_2  background strain;;C57BL6/J|genotype;;Wild type|pairs;;5|source_name;;Small intestine|tissue;;small intestinal  12  16    0.571
+461971          WT_2  background strain;;C57BL6/J|genotype;;Wild type|pairs;;5|source_name;;Small intestine|tissue;;small intestinal   7  21    0.750
+461975     WT-IL22_3  background strain;;C57BL6/J|genotype;;Wild type|pairs;;6|source_name;;Small intestine|tissue;;small intestinal   1   2    0.667
+461979     WT-IL22_3  background strain;;C57BL6/J|genotype;;Wild type|pairs;;6|source_name;;Small intestine|tissue;;small intestinal   1  10    0.909
+461983          WT_3  background strain;;C57BL6/J|genotype;;Wild type|pairs;;6|source_name;;Small intestine|tissue;;small intestinal  14  13    0.481
+461987          WT_3  background strain;;C57BL6/J|genotype;;Wild type|pairs;;6|source_name;;Small intestine|tissue;;small intestinal  14  14    0.500
+923724    APC-IL22_2  background strain;;C57BL6/J|genotype;;Apc Min/Min|pairs;;2|source_name;;Small intestine|tissue;;small intestin  19  25    0.568
+923781    APC-IL22_2  background strain;;C57BL6/J|genotype;;Apc Min/Min|pairs;;2|source_name;;Small intestine|tissue;;small intestin   6  48    0.889
+923820         APC_3  background strain;;C57BL6/J|genotype;;Apc Min/Min|pairs;;3|source_name;;Small intestine|tissue;;small intestin   8  45    0.849
+923836     WT-IL22_1  background strain;;C57BL6/J|genotype;;Wild type|pairs;;4|source_name;;Small intestine|tissue;;small intestinal   2   9    0.818
+923844     WT-IL22_1  background strain;;C57BL6/J|genotype;;Wild type|pairs;;4|source_name;;Small intestine|tissue;;small intestinal   1   8    0.889

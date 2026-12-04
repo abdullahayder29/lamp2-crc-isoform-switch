@@ -1,0 +1,272 @@
+﻿===== ERP014176 20
+        Sample Name SRA accession     A     B  B_share
+rail_id                                               
+434310   ERS1054340    ERS1054340  32.0  15.0    0.319
+434314   ERS1054340    ERS1054340  45.0   5.0    0.100
+434318   ERS1054340    ERS1054340  29.0  17.0    0.370
+434322   ERS1054340    ERS1054340  37.0  14.0    0.275
+434326   ERS1054341    ERS1054341  40.0  15.0    0.273
+434330   ERS1054341    ERS1054341  37.0   9.0    0.196
+434334   ERS1054341    ERS1054341  44.0  10.0    0.185
+434338   ERS1054341    ERS1054341  41.0  15.0    0.268
+434342   ERS1054342    ERS1054342  26.0  12.0    0.316
+434370   ERS1054342    ERS1054342  33.0  10.0    0.233
+434375   ERS1054342    ERS1054342  35.0   9.0    0.205
+434378   ERS1054342    ERS1054342  30.0  12.0    0.286
+434382   ERS1054343    ERS1054343  35.0  11.0    0.239
+434386   ERS1054343    ERS1054343  45.0   4.0    0.082
+434390   ERS1054343    ERS1054343  32.0  14.0    0.304
+434394   ERS1054343    ERS1054343  41.0   9.0    0.180
+217203   ERS1054344    ERS1054344  64.0  13.0    0.169
+217217   ERS1054344    ERS1054344  58.0  19.0    0.247
+434398   ERS1054344    ERS1054344  59.0  20.0    0.253
+434402   ERS1054344    ERS1054344  73.0  18.0    0.198
+===== ERP113260 18
+               age            disease                                        genotype                                                                    phenotype     sex      A      B  B_share
+rail_id                                                                                                                                                                                          
+333406          10             normal                VillinCreER Bcl9fl/fl Bcl9lfl/fl                                     epithelium-specific Bcl9; Bcl9l knockout  female  352.0  108.0    0.235
+667684          11  intestinal cancer  VillinCreER Ctnnb1ex3/ex3 Bcl9fl/fl Bcl9lfl/fl  epithelium-specific Bcl9; Bcl9l knockout and mutant beta-catenin expression  female  120.0   14.0    0.104
+667692          11  intestinal cancer  VillinCreER Ctnnb1ex3/ex3 Bcl9fl/fl Bcl9lfl/fl  epithelium-specific Bcl9; Bcl9l knockout and mutant beta-catenin expression  female  109.0   28.0    0.204
+333382          12  intestinal cancer                            VillinCreER Apcfl/fl                                             epithelium-specific Apc knockout    male   91.0   60.0    0.397
+333386          12  intestinal cancer                            VillinCreER Apcfl/fl                                             epithelium-specific Apc knockout  female   90.0   51.0    0.362
+333390          12  intestinal cancer                            VillinCreER Apcfl/fl                                             epithelium-specific Apc knockout  female   83.0   42.0    0.336
+333394          12  intestinal cancer       VillinCreER Apcfl/fl Bcl9fl/fl Bcl9lfl/fl                                epithelium-specific Apc; Bcl9; Bcl9l knockout    male  108.0   30.0    0.217
+333398          12  intestinal cancer       VillinCreER Apcfl/fl Bcl9fl/fl Bcl9lfl/fl                                epithelium-specific Apc; Bcl9; Bcl9l knockout    male   96.0   37.0    0.278
+333402          12  intestinal cancer       VillinCreER Apcfl/fl Bcl9fl/fl Bcl9lfl/fl                                epithelium-specific Apc; Bcl9; Bcl9l knockout  female   95.0   31.0    0.246
+333826          12  intestinal cancer                       VillinCreER Ctnnb1ex3/ex3                           epithelium-specific mutant beta-catenin expression    male   55.0   10.0    0.154
+333831          12  intestinal cancer                       VillinCreER Ctnnb1ex3/ex3                           epithelium-specific mutant beta-catenin expression    male   67.0   29.0    0.302
+333835           6  intestinal cancer                       VillinCreER Ctnnb1ex3/ex3                           epithelium-specific mutant beta-catenin expression    male   75.0   11.0    0.128
+333851           9             normal                              wild type genotype                                                                    wild type  female   85.0   24.0    0.220
+333855           9             normal                              wild type genotype                                                                    wild type  female   98.0   15.0    0.133
+667716           9             normal                              wild type genotype                                                                    wild type    male   96.0   19.0    0.165
+333839   >10 weeks  intestinal cancer  VillinCreER Ctnnb1ex3/ex3 Bcl9fl/fl Bcl9lfl/fl  epithelium-specific Bcl9; Bcl9l knockout and mutant beta-catenin expression    male   95.0   19.0    0.167
+333414   >10 weeks             normal                VillinCreER Bcl9fl/fl Bcl9lfl/fl                                     epithelium-specific Bcl9; Bcl9l knockout    male  118.0   20.0    0.145
+333410         NaN             normal                VillinCreER Bcl9fl/fl Bcl9lfl/fl                                     epithelium-specific Bcl9; Bcl9l knockout  female  105.0   20.0    0.160
+===== SRP044220 18
+         genotype/variation                                               source_name                    tissue      A      B  B_share
+rail_id                                                                                                                               
+337318            Apc min/+                          Apc Min small intestinal adenoma  small intestinal adenoma  205.0  138.0    0.402
+674692            Apc min/+                          Apc Min small intestinal adenoma  small intestinal adenoma  267.0  151.0    0.361
+674700            Apc min/+                          Apc Min small intestinal adenoma  small intestinal adenoma  303.0  127.0    0.295
+337306            Apc min/+                           Apc Min small intestinal crypts   Small intestinal crypts   85.0   29.0    0.254
+337310            Apc min/+                           Apc Min small intestinal crypts   Small intestinal crypts  105.0   23.0    0.180
+337314            Apc min/+                           Apc Min small intestinal crypts   Small intestinal crypts   95.0   19.0    0.167
+674732   Apc min/+ Rad21+/-  Apc Min Rad21+/- double mutant small intestinal adenomas  small intestinal adenoma  534.0  484.0    0.475
+674740   Apc min/+ Rad21+/-  Apc Min Rad21+/- double mutant small intestinal adenomas  small intestinal adenoma  329.0  257.0    0.439
+674748   Apc min/+ Rad21+/-  Apc Min Rad21+/- double mutant small intestinal adenomas  small intestinal adenoma  446.0  328.0    0.424
+674708   Apc min/+ Rad21+/-    Apc Min Rad21+/- double mutant small intestinal crypts   Small intestinal crypts  143.0   49.0    0.255
+674716   Apc min/+ Rad21+/-    Apc Min Rad21+/- double mutant small intestinal crypts   Small intestinal crypts  164.0   72.0    0.305
+674724   Apc min/+ Rad21+/-    Apc Min Rad21+/- double mutant small intestinal crypts   Small intestinal crypts  113.0   39.0    0.257
+337295             Rad21+/-                          Rad21+/- small intestinal crypts   Small intestinal crypts  122.0   54.0    0.307
+337298             Rad21+/-                          Rad21+/- small intestinal crypts   Small intestinal crypts   90.0   59.0    0.396
+337302             Rad21+/-                          Rad21+/- small intestinal crypts   Small intestinal crypts   83.0   61.0    0.424
+337283            Wild type                                WT small intestinal crypts   Small intestinal crypts   73.0   23.0    0.240
+337286            Wild type                                WT small intestinal crypts   Small intestinal crypts   87.0   28.0    0.243
+337290            Wild type                                WT small intestinal crypts   Small intestinal crypts  134.0   31.0    0.188
+===== SRP056447 20
+        dox treatment    genotype   source_name        tissue      A      B  B_share
+rail_id                                                                             
+1803148           OFF       shAPC   Colon Polyp   Colon Polyp  195.0  184.0    0.485
+1803163           OFF       shAPC   Colon Polyp   Colon Polyp  214.0  157.0    0.423
+1803274           OFF       shAPC   Colon Polyp   Colon Polyp  142.0  153.0    0.519
+1803291           OFF       shAPC   Colon Polyp   Colon Polyp  143.0  123.0    0.462
+1803084           OFF  shAPC/Kras   Colon Polyp   Colon Polyp  124.0  106.0    0.461
+1803100           OFF  shAPC/Kras   Colon Polyp   Colon Polyp  153.0  137.0    0.472
+1803117           OFF  shAPC/Kras   Colon Polyp   Colon Polyp  155.0   99.0    0.390
+1803132           OFF  shAPC/Kras   Colon Polyp   Colon Polyp  161.0   83.0    0.340
+1803341           OFF   shRenilla  Colon Mucosa  Colon Mucosa   77.0   74.0    0.490
+1803357           OFF   shRenilla  Colon Mucosa  Colon Mucosa   75.0   63.0    0.457
+1802862            ON       shAPC   Colon Polyp   Colon Polyp  615.0  471.0    0.434
+1802878            ON       shAPC   Colon Polyp   Colon Polyp  400.0  331.0    0.453
+1802894            ON       shAPC   Colon Polyp   Colon Polyp  255.0  282.0    0.525
+1802909            ON       shAPC   Colon Polyp   Colon Polyp  259.0  241.0    0.482
+1803021            ON  shAPC/Kras   Colon Polyp   Colon Polyp  258.0  149.0    0.366
+1803038            ON  shAPC/Kras   Colon Polyp   Colon Polyp  160.0  150.0    0.484
+1803053            ON  shAPC/Kras   Colon Polyp   Colon Polyp  152.0  175.0    0.535
+1803068            ON  shAPC/Kras   Colon Polyp   Colon Polyp  123.0   60.0    0.328
+1803308            ON   shRenilla  Colon Mucosa  Colon Mucosa   90.0   70.0    0.438
+1803323            ON   shRenilla  Colon Mucosa  Colon Mucosa   83.0   54.0    0.394
+===== SRP105299 60
+        culture condition     genotype/variation     A     B  B_share
+rail_id                                                              
+967375           EN media  Apc delta/delta (Apc)  25.0  20.0    0.444
+967430           EN media  Apc delta/delta (Apc)  23.0  33.0    0.589
+967438           EN media  Apc delta/delta (Apc)  23.0  31.0    0.574
+967447           EN media  Apc delta/delta (Apc)  36.0  44.0    0.550
+967463           EN media  Apc delta/delta (Apc)  28.0  34.0    0.548
+967470           EN media  Apc delta/delta (Apc)  36.0  37.0    0.507
+967478           EN media  Apc delta/delta (Apc)  42.0  36.0    0.462
+967487           EN media  Apc delta/delta (Apc)  23.0  47.0    0.671
+1934712          EN media  Apc delta/delta (Apc)  22.0  34.0    0.607
+1934729          EN media  Apc delta/delta (Apc)  18.0  35.0    0.660
+1934905          EN media  Apc delta/delta (Apc)  40.0  35.0    0.467
+1934984          EN media  Apc delta/delta (Apc)  34.0  38.0    0.528
+1935003          EN media  Apc delta/delta (Apc)  50.0  36.0    0.419
+1935115          EN media  Apc delta/delta (Apc)  31.0  53.0    0.631
+1935131          EN media  Apc delta/delta (Apc)  34.0  57.0    0.626
+1935146          EN media  Apc delta/delta (Apc)  38.0  41.0    0.519
+1935161          EN media  Ptprk-Rspo3 (P-Rspo3)  24.0  19.0    0.442
+1935177          EN media  Ptprk-Rspo3 (P-Rspo3)  21.0  21.0    0.500
+1935192          EN media  Ptprk-Rspo3 (P-Rspo3)  24.0  21.0    0.467
+1935209          EN media  Ptprk-Rspo3 (P-Rspo3)  20.0  16.0    0.444
+1935224          EN media  Ptprk-Rspo3 (P-Rspo3)  25.0  17.0    0.405
+1935241          EN media  Ptprk-Rspo3 (P-Rspo3)  27.0  21.0    0.438
+1935257          EN media  Ptprk-Rspo3 (P-Rspo3)  37.0  20.0    0.351
+1935369          EN media  Ptprk-Rspo3 (P-Rspo3)  23.0  18.0    0.439
+1935386          EN media  Ptprk-Rspo3 (P-Rspo3)  31.0  16.0    0.340
+1935401          EN media  Ptprk-Rspo3 (P-Rspo3)  22.0  19.0    0.463
+1935416          EN media  Ptprk-Rspo3 (P-Rspo3)  27.0  11.0    0.289
+1935432          EN media  Ptprk-Rspo3 (P-Rspo3)  21.0  19.0    0.475
+1935450          EN media  Ptprk-Rspo3 (P-Rspo3)  38.0  12.0    0.240
+1935464          EN media  Ptprk-Rspo3 (P-Rspo3)  41.0  21.0    0.339
+1935482          EN media  Ptprk-Rspo3 (P-Rspo3)  26.0  24.0    0.480
+1935497          EN media  Ptprk-Rspo3 (P-Rspo3)  33.0  15.0    0.312
+1935737          EN media  Ptprk-Rspo3 (P-Rspo3)  18.0  12.0    0.400
+1935754          EN media  Ptprk-Rspo3 (P-Rspo3)  22.0  15.0    0.405
+1935772          EN media  Ptprk-Rspo3 (P-Rspo3)  24.0  10.0    0.294
+1937418          EN media  Ptprk-Rspo3 (P-Rspo3)  27.0  11.0    0.289
+967351          ENR media     APC flox/flox (WT)  27.0  19.0    0.413
+1934361         ENR media     APC flox/flox (WT)  37.0  27.0    0.422
+1934377         ENR media     APC flox/flox (WT)  42.0  23.0    0.354
+1934392         ENR media     APC flox/flox (WT)  43.0  12.0    0.218
+1934409         ENR media     APC flox/flox (WT)  34.0  12.0    0.261
+1934425         ENR media     APC flox/flox (WT)  23.0   8.0    0.258
+1934441         ENR media     APC flox/flox (WT)  28.0  13.0    0.317
+1934457         ENR media     APC flox/flox (WT)  20.0  15.0    0.429
+1934474         ENR media     APC flox/flox (WT)  20.0  22.0    0.524
+1934489         ENR media     APC flox/flox (WT)  28.0  16.0    0.364
+1934601         ENR media     APC flox/flox (WT)  18.0  25.0    0.581
+1934617         ENR media     APC flox/flox (WT)  32.0  16.0    0.333
+1934633         ENR media     APC flox/flox (WT)  28.0  14.0    0.333
+1934650         ENR media     APC flox/flox (WT)  29.0  16.0    0.356
+1934666         ENR media     APC flox/flox (WT)  35.0  12.0    0.255
+1934683         ENR media     APC flox/flox (WT)  35.0  17.0    0.327
+967759          ENR media         Dox naive (WT)  26.0  12.0    0.316
+967815          ENR media         Dox naive (WT)  30.0  15.0    0.333
+967823          ENR media         Dox naive (WT)  29.0  17.0    0.370
+967831          ENR media         Dox naive (WT)  24.0  15.0    0.385
+967838          ENR media         Dox naive (WT)  23.0  17.0    0.425
+967846          ENR media         Dox naive (WT)  30.0  17.0    0.362
+967855          ENR media         Dox naive (WT)  27.0  18.0    0.400
+1935720         ENR media         Dox naive (WT)  26.0  17.0    0.395
+===== SRP106321 8
+          genotype    source_name treatment     A      B  B_share
+rail_id                                                          
+2821843   ApcMin/+  colon adenoma      none  82.0  186.0    0.694
+2821874   ApcMin/+  colon adenoma      none  87.0  193.0    0.689
+2821906   ApcMin/+  colon adenoma      none  76.0  165.0    0.685
+2821811   ApcMin/+   colon tissue      none  13.0   33.0    0.717
+2822164  wild-type  colon adenoma   AOM/DSS  59.0  149.0    0.716
+2822196  wild-type  colon adenoma   AOM/DSS  55.0  106.0    0.658
+2822229  wild-type  colon adenoma   AOM/DSS  60.0  111.0    0.649
+2821940  wild-type   colon tissue   AOM/DSS  24.0   26.0    0.520
+===== SRP108279 6
+                          genotype     A     B  B_share
+rail_id                                                
+1926460               Vil-Cre-ERT2  12.0  16.0    0.571
+1926476               Vil-Cre-ERT2  44.0  41.0    0.482
+1926492               Vil-Cre-ERT2  27.0  37.0    0.578
+1926508  Vil-Cre-ERT2; AP4deltaIEC  33.0  29.0    0.468
+1926526  Vil-Cre-ERT2; AP4deltaIEC  29.0  36.0    0.554
+3853072  Vil-Cre-ERT2; AP4deltaIEC  16.0  20.0    0.556
+===== SRP114695 15
+                        genotype/variation  treatment     A     B  B_share
+rail_id                                                                   
+3330196  Smad4f/f; Ex3f/+;Villin-CreER(T2)  tamoxifen  10.0   8.0    0.444
+3330227  Smad4f/f; Ex3f/+;Villin-CreER(T2)  tamoxifen   7.0   4.0    0.364
+3330258  Smad4f/f; Ex3f/+;Villin-CreER(T2)  tamoxifen  12.0   7.0    0.368
+3330290  Smad4f/f; Ex3f/+;Villin-CreER(T2)  tamoxifen  11.0   6.0    0.353
+3330323  Smad4f/f; Ex3f/+;Villin-CreER(T2)  tamoxifen   7.0   8.0    0.533
+3330356  Smad4f/f; Ex3f/+;Villin-CreER(T2)  tamoxifen   9.0   7.0    0.438
+3329811          Smad4f/f;Villin-CreER(T2)  tamoxifen   6.0   6.0    0.500
+3329841          Smad4f/f;Villin-CreER(T2)  tamoxifen   7.0   6.0    0.462
+3330065          Smad4f/f;Villin-CreER(T2)  tamoxifen   4.0   5.0    0.556
+3330096          Smad4f/f;Villin-CreER(T2)  tamoxifen   8.0  13.0    0.619
+3330131          Smad4f/f;Villin-CreER(T2)  tamoxifen  15.0  15.0    0.500
+3330164          Smad4f/f;Villin-CreER(T2)  tamoxifen  14.0   9.0    0.391
+3329716                      control mouse    vehicle  24.0  19.0    0.442
+3329748                      control mouse    vehicle  21.0  12.0    0.364
+3329780                      control mouse    vehicle  28.0  22.0    0.440
+===== SRP165219 6
+           genotype     A      B  B_share
+rail_id                                  
+3803252  Apc1322T/+  92.0  122.0    0.570
+3803283  Apc1322T/+  59.0   74.0    0.556
+3803318  Apc1322T/+  58.0   65.0    0.528
+3803350    ApcMin/+  81.0  152.0    0.652
+3803383    ApcMin/+  53.0   88.0    0.624
+3803414    ApcMin/+  95.0  134.0    0.585
+===== SRP187419 44
+        Biological_replicate     Genotype growth_media   isolate     Mutation      A      B  B_share
+rail_id                                                                                             
+7656995          Replicate 1      Apc.Min            E  Female 1      Apc.Min   37.0   66.0    0.641
+7657570          Replicate 1      Apc.Min            E  Female 1      Apc.Min   15.0   39.0    0.722
+7654562          Replicate 1   Apc.Q1405X            E  Female 1   Apc.Q1405X   28.0   52.0    0.650
+7654820          Replicate 1   Apc.Q1405X            E  Female 1   Apc.Q1405X  133.0   72.0    0.351
+7657701          Replicate 1    Apc.Q884X            E  Female 1    Apc.Q884X   57.0   85.0    0.599
+7657891          Replicate 1    Apc.Q884X            E  Female 1    Apc.Q884X   33.0   72.0    0.686
+3829279          Replicate 1  Ctnnb1.S33F            E  Female 1  Ctnnb1.S33F   41.0  100.0    0.709
+7655846          Replicate 1  Ctnnb1.S33F            E  Female 1  Ctnnb1.S33F   55.0   78.0    0.586
+7655974          Replicate 1           WT            E  Female 1           WT   40.0   30.0    0.429
+7656613          Replicate 1           WT          ENR  Female 1           WT   30.0   27.0    0.474
+7656868          Replicate 1           WT          ENR  Female 1           WT   53.0   39.0    0.424
+7654945          Replicate 1   shApc.2235            E  Female 1   shApc.2235   68.0  102.0    0.600
+7655653          Replicate 1   shApc.2235            E  Female 1   shApc.2235   91.0   53.0    0.368
+7655458          Replicate 2      Apc.Min            E    Male 1      Apc.Min   59.0  111.0    0.653
+7657637          Replicate 2      Apc.Min            E    Male 1      Apc.Min   64.0  110.0    0.632
+7654499          Replicate 2   Apc.Q1405X            E  Female 2   Apc.Q1405X   73.0   88.0    0.547
+7654756          Replicate 2   Apc.Q1405X            E  Female 2   Apc.Q1405X  126.0   68.0    0.351
+7657059          Replicate 2    Apc.Q884X            E  Female 2    Apc.Q884X   29.0   57.0    0.663
+7657764          Replicate 2    Apc.Q884X            E  Female 2    Apc.Q884X   54.0  106.0    0.662
+7655781          Replicate 2  Ctnnb1.S33F            E  Female 2  Ctnnb1.S33F   39.0   69.0    0.639
+7657953          Replicate 2  Ctnnb1.S33F            E  Female 2  Ctnnb1.S33F   47.0  106.0    0.693
+7655910          Replicate 2           WT            E  Female 2           WT   46.0   34.0    0.425
+7656550          Replicate 2           WT          ENR  Female 2           WT   18.0   43.0    0.705
+7656804          Replicate 2           WT          ENR  Female 2           WT   25.0   48.0    0.658
+7654883          Replicate 2   shApc.2235            E  Female 2   shApc.2235   71.0   94.0    0.570
+7655588          Replicate 2   shApc.2235            E  Female 2   shApc.2235  130.0   49.0    0.274
+7655010          Replicate 3      Apc.Min            E    Male 2      Apc.Min    9.0   71.0    0.888
+7656929          Replicate 3      Apc.Min            E    Male 2      Apc.Min   22.0   75.0    0.773
+7653920          Replicate 3   Apc.Q1405X            E    Male 1   Apc.Q1405X  174.0   67.0    0.278
+7654694          Replicate 3   Apc.Q1405X            E    Male 1   Apc.Q1405X   48.0   67.0    0.583
+7657508          Replicate 3    Apc.Q884X            E    Male 2    Apc.Q884X   22.0   76.0    0.776
+7657828          Replicate 3    Apc.Q884X            E    Male 2    Apc.Q884X   39.0  117.0    0.750
+3829023          Replicate 3  Ctnnb1.S33F            E    Male 2  Ctnnb1.S33F   71.0  161.0    0.694
+3829055          Replicate 3  Ctnnb1.S33F            E    Male 2  Ctnnb1.S33F   46.0  116.0    0.716
+7654434          Replicate 3           WT            E    Male 1           WT   46.0   44.0    0.489
+7656486          Replicate 3           WT          ENR    Male 1           WT   27.0   41.0    0.603
+7656741          Replicate 3           WT          ENR    Male 1           WT   53.0   67.0    0.558
+7655524          Replicate 3   shApc.2235            E    Male 2   shApc.2235   99.0   59.0    0.373
+7655717          Replicate 3   shApc.2235            E    Male 2   shApc.2235   59.0  135.0    0.696
+7653857          Replicate 4   Apc.Q1405X            E    Male 2   Apc.Q1405X  122.0   71.0    0.368
+7654628          Replicate 4   Apc.Q1405X            E    Male 2   Apc.Q1405X   71.0   83.0    0.539
+7653986          Replicate 4           WT            E    Male 2           WT   34.0   60.0    0.638
+7656036          Replicate 4           WT          ENR    Male 2           WT   21.0   42.0    0.667
+7656677          Replicate 4           WT          ENR    Male 2           WT   31.0   61.0    0.663
+===== SRP226828 24
+            genotype pairs                    treatment     A     B  B_share
+rail_id                                                                     
+461846   Apc Min/Min     1  IL-22 (2ng/ml) for 3 hours)  18.0  38.0    0.679
+461850   Apc Min/Min     1  IL-22 (2ng/ml) for 3 hours)  18.0  40.0    0.690
+461855   Apc Min/Min     1                    Untreated   8.0  30.0    0.789
+461859   Apc Min/Min     1                    Untreated  11.0  38.0    0.776
+461895   Apc Min/Min     2                    Untreated  10.0  35.0    0.778
+461899   Apc Min/Min     2                    Untreated  11.0  39.0    0.780
+923724   Apc Min/Min     2  IL-22 (2ng/ml) for 3 hours)  19.0  25.0    0.568
+923781   Apc Min/Min     2  IL-22 (2ng/ml) for 3 hours)   6.0  48.0    0.889
+461903   Apc Min/Min     3  IL-22 (2ng/ml) for 3 hours)  20.0  58.0    0.744
+461907   Apc Min/Min     3  IL-22 (2ng/ml) for 3 hours)  18.0  56.0    0.757
+461915   Apc Min/Min     3                    Untreated  10.0  39.0    0.796
+923820   Apc Min/Min     3                    Untreated   8.0  45.0    0.849
+461927     Wild type     4                    Untreated   2.0  10.0    0.833
+461955     Wild type     4                    Untreated   7.0  15.0    0.682
+923836     Wild type     4  IL-22 (2ng/ml) for 3 hours)   2.0   9.0    0.818
+923844     Wild type     4  IL-22 (2ng/ml) for 3 hours)   1.0   8.0    0.889
+461959     Wild type     5  IL-22 (2ng/ml) for 3 hours)  20.0   3.0    0.130
+461963     Wild type     5  IL-22 (2ng/ml) for 3 hours)  19.0   2.0    0.095
+461967     Wild type     5                    Untreated  12.0  16.0    0.571
+461971     Wild type     5                    Untreated   7.0  21.0    0.750
+461975     Wild type     6  IL-22 (2ng/ml) for 3 hours)   1.0   2.0    0.667
+461979     Wild type     6  IL-22 (2ng/ml) for 3 hours)   1.0  10.0    0.909
+461983     Wild type     6                    Untreated  14.0  13.0    0.481
+461987     Wild type     6                    Untreated  14.0  14.0    0.500

@@ -1,0 +1,4 @@
+group1	group0	n1	n0	median_diff	p_mwu
+cancer, LCM	normal, homogenized	104	25	0.6539018990000001	1.1110648375553119e-05
+cancer, homogenized	normal, homogenized	19	25	1.1574940179999995	1.05573465144013e-06
+cancer, homogenized	cancer, LCM	19	104	0.5035921189999994	0.0029038804651392

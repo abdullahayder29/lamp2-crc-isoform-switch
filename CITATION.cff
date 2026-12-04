@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite them as below."
+title: "LAMP2 isoform switching in colorectal cancer: code and results"
+authors:
+  - family-names: Flaih
+    given-names: Abdullah Hayder
+    orcid: "https://orcid.org/0009-0000-9003-7840"
+    affiliation: "Department of Biology, College of Sciences, Salahaddin University-Erbil, Erbil, Iraq"
+license: MIT
+repository-code: "https://github.com/abdullahayder29/lamp2-crc-isoform-switch"
+keywords:
+  - chaperone-mediated autophagy
+  - LAMP2
+  - alternative splicing
+  - colorectal cancer
+  - WNT signalling

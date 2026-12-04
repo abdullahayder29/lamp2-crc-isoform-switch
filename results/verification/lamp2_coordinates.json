@@ -1,0 +1,721 @@
+{
+ "human": [
+  {
+   "transcript": "ENST00000200639",
+   "name": "LAMP2-201",
+   "chrom": "X",
+   "intron_start": 120431463,
+   "intron_end": 120441729,
+   "last_exon": [
+    120426148,
+    120431462
+   ],
+   "c_term": "GLKHHHAGYEQF",
+   "length": 410
+  },
+  {
+   "transcript": "ENST00000434600",
+   "name": "LAMP2-203",
+   "chrom": "X",
+   "intron_start": 120428627,
+   "intron_end": 120441729,
+   "last_exon": [
+    120427827,
+    120428626
+   ],
+   "c_term": "GRRKSRTGYQSV",
+   "length": 411
+  },
+  {
+   "transcript": "ENST00000706600",
+   "name": "LAMP2-205",
+   "chrom": "X",
+   "intron_start": 120432687,
+   "intron_end": 120441729,
+   "last_exon": [
+    120431015,
+    120432686
+   ],
+   "c_term": "TSEMKSCLISCC",
+   "length": 454
+  },
+  {
+   "transcript": "ENST00000371335",
+   "name": "LAMP2-202",
+   "chrom": "X",
+   "intron_start": 120439294,
+   "intron_end": 120441729,
+   "last_exon": [
+    120436494,
+    120439293
+   ],
+   "c_term": "GRRKSYAGYQTL",
+   "length": 410
+  },
+  {
+   "transcript": "ENST00000866853",
+   "name": "LAMP2-206",
+   "chrom": "X",
+   "intron_start": 120431463,
+   "intron_end": 120433994,
+   "last_exon": [
+    120429941,
+    120431462
+   ],
+   "c_term": "GLKHHHAGYEQF",
+   "length": 426
+  },
+  {
+   "transcript": "ENST00000866854",
+   "name": "LAMP2-207",
+   "chrom": "X",
+   "intron_start": 120431463,
+   "intron_end": 120441729,
+   "last_exon": [
+    120430940,
+    120431462
+   ],
+   "c_term": "GLKHHHAGYEQF",
+   "length": 299
+  },
+  {
+   "transcript": "ENST00000866855",
+   "name": "LAMP2-208",
+   "chrom": "X",
+   "intron_start": 120431463,
+   "intron_end": 120441729,
+   "last_exon": [
+    120430940,
+    120431462
+   ],
+   "c_term": "GLKHHHAGYEQF",
+   "length": 397
+  },
+  {
+   "transcript": "ENST00000866856",
+   "name": "LAMP2-209",
+   "chrom": "X",
+   "intron_start": 120431463,
+   "intron_end": 120441729,
+   "last_exon": [
+    120430942,
+    120431462
+   ],
+   "c_term": "GLKHHHAGYEQF",
+   "length": 452
+  },
+  {
+   "transcript": "ENST00000866857",
+   "name": "LAMP2-210",
+   "chrom": "X",
+   "intron_start": 120431463,
+   "intron_end": 120441729,
+   "last_exon": [
+    120431031,
+    120431462
+   ],
+   "c_term": "GLKHHHAGYEQF",
+   "length": 415
+  },
+  {
+   "transcript": "ENST00000866858",
+   "name": "LAMP2-211",
+   "chrom": "X",
+   "intron_start": 120431463,
+   "intron_end": 120441729,
+   "last_exon": [
+    120431146,
+    120431462
+   ],
+   "c_term": "GLKHHHAGYEQF",
+   "length": 441
+  },
+  {
+   "transcript": "ENST00000936274",
+   "name": "LAMP2-212",
+   "chrom": "X",
+   "intron_start": 120431463,
+   "intron_end": 120441729,
+   "last_exon": [
+    120431150,
+    120431462
+   ],
+   "c_term": "GLKHHHAGYEQF",
+   "length": 122
+  },
+  {
+   "transcript": "ENST00000952162",
+   "name": "LAMP2-213",
+   "chrom": "X",
+   "intron_start": 120431463,
+   "intron_end": 120441729,
+   "last_exon": [
+    120429939,
+    120431462
+   ],
+   "c_term": "GLKHHHAGYEQF",
+   "length": 409
+  },
+  {
+   "transcript": "ENST00000952163",
+   "name": "LAMP2-214",
+   "chrom": "X",
+   "intron_start": 120431463,
+   "intron_end": 120435052,
+   "last_exon": [
+    120430935,
+    120431462
+   ],
+   "c_term": "GLKHHHAGYEQF",
+   "length": 436
+  },
+  {
+   "transcript": "ENST00000952164",
+   "name": "LAMP2-215",
+   "chrom": "X",
+   "intron_start": 120431463,
+   "intron_end": 120442598,
+   "last_exon": [
+    120430936,
+    120431462
+   ],
+   "c_term": "GLKHHHAGYEQF",
+   "length": 355
+  },
+  {
+   "transcript": "ENST00000952165",
+   "name": "LAMP2-216",
+   "chrom": "X",
+   "intron_start": 120431463,
+   "intron_end": 120441729,
+   "last_exon": [
+    120430940,
+    120431462
+   ],
+   "c_term": "GLKHHHAGYEQF",
+   "length": 409
+  },
+  {
+   "transcript": "ENST00000952166",
+   "name": "LAMP2-217",
+   "chrom": "X",
+   "intron_start": 120431457,
+   "intron_end": 120441729,
+   "last_exon": [
+    120430942,
+    120431456
+   ],
+   "c_term": "GLKHHHAGYEQF",
+   "length": 408
+  },
+  {
+   "transcript": "ENST00000952167",
+   "name": "LAMP2-218",
+   "chrom": "X",
+   "intron_start": 120431463,
+   "intron_end": 120441729,
+   "last_exon": [
+    120430941,
+    120431462
+   ],
+   "c_term": "GLKHHHAGYEQF",
+   "length": 364
+  },
+  {
+   "transcript": "ENST00000952168",
+   "name": "LAMP2-219",
+   "chrom": "X",
+   "intron_start": 120431463,
+   "intron_end": 120441729,
+   "last_exon": [
+    120430943,
+    120431462
+   ],
+   "c_term": "GLKHHHAGYEQF",
+   "length": 442
+  },
+  {
+   "transcript": "ENST00000976211",
+   "name": "LAMP2-221",
+   "chrom": "X",
+   "intron_start": 120431463,
+   "intron_end": 120439115,
+   "last_exon": [
+    120430941,
+    120431462
+   ],
+   "c_term": "GRRKSYAGYQTL",
+   "length": 410
+  },
+  {
+   "transcript": "ENST00000976214",
+   "name": "LAMP2-222",
+   "chrom": "X",
+   "intron_start": 120437192,
+   "intron_end": 120441729,
+   "last_exon": [
+    120436496,
+    120437191
+   ],
+   "c_term": "PFNVTQGKYSTA",
+   "length": 365
+  },
+  {
+   "transcript": "ENST00000976215",
+   "name": "LAMP2-223",
+   "chrom": "X",
+   "intron_start": 120439294,
+   "intron_end": 120441729,
+   "last_exon": [
+    120436502,
+    120439293
+   ],
+   "c_term": "GRRKSYAGYQTL",
+   "length": 299
+  },
+  {
+   "transcript": "ENST00000976216",
+   "name": "LAMP2-224",
+   "chrom": "X",
+   "intron_start": 120439294,
+   "intron_end": 120441729,
+   "last_exon": [
+    120438037,
+    120439293
+   ],
+   "c_term": "GRRKSYAGYQTL",
+   "length": 397
+  },
+  {
+   "transcript": "ENST00001009247",
+   "name": "LAMP2-229",
+   "chrom": "X",
+   "intron_start": 120439294,
+   "intron_end": 120441729,
+   "last_exon": [
+    120436496,
+    120439293
+   ],
+   "c_term": "GRRKSYAGYQTL",
+   "length": 409
+  },
+  {
+   "transcript": "ENST00001009248",
+   "name": "LAMP2-230",
+   "chrom": "X",
+   "intron_start": 120439294,
+   "intron_end": 120441729,
+   "last_exon": [
+    120436496,
+    120439293
+   ],
+   "c_term": "GRRKSYAGYQTL",
+   "length": 441
+  },
+  {
+   "transcript": "ENST00001110306",
+   "name": "LAMP2-232",
+   "chrom": "X",
+   "intron_start": 120441895,
+   "intron_end": 120442598,
+   "last_exon": [
+    120439926,
+    120441894
+   ],
+   "c_term": "NLCSYVDRWLFL",
+   "length": 385
+  },
+  {
+   "transcript": "ENST00001110307",
+   "name": "LAMP2-233",
+   "chrom": "X",
+   "intron_start": 120446428,
+   "intron_end": 120447840,
+   "last_exon": [
+    120446025,
+    120446427
+   ],
+   "c_term": "VRFILLETHLKV",
+   "length": 307
+  },
+  {
+   "transcript": "ENST00001133543",
+   "name": "LAMP2-234",
+   "chrom": "X",
+   "intron_start": 120431463,
+   "intron_end": 120441729,
+   "last_exon": [
+    120426148,
+    120431462
+   ],
+   "c_term": "GLKHHHAGYEQF",
+   "length": 410
+  }
+ ],
+ "mouse_GRCm39": [
+  {
+   "transcript": "ENSMUST00000074913",
+   "name": "Lamp2-203",
+   "chrom": "X",
+   "intron_start": 37491159,
+   "intron_end": 37513143,
+   "last_exon": [
+    37490234,
+    37491158
+   ],
+   "c_term": "GRRKSRTGYQSV",
+   "length": 416
+  },
+  {
+   "transcript": "ENSMUST00000016678",
+   "name": "Lamp2-201",
+   "chrom": "X",
+   "intron_start": 37494449,
+   "intron_end": 37513143,
+   "last_exon": [
+    37493939,
+    37494448
+   ],
+   "c_term": "GLKRHHTGYEQF",
+   "length": 415
+  },
+  {
+   "transcript": "ENSMUST00000061755",
+   "name": "Lamp2-202",
+   "chrom": "X",
+   "intron_start": 37510729,
+   "intron_end": 37513143,
+   "last_exon": [
+    37508384,
+    37510728
+   ],
+   "c_term": "GRRKTYAGYQTL",
+   "length": 415
+  },
+  {
+   "transcript": "ENSMUST00000529684",
+   "name": "Lamp2-206",
+   "chrom": "X",
+   "intron_start": 37491159,
+   "intron_end": 37513143,
+   "last_exon": [
+    37488520,
+    37491158
+   ],
+   "c_term": "GRRKSRTGYQSV",
+   "length": 415
+  },
+  {
+   "transcript": "ENSMUST00000529687",
+   "name": "Lamp2-209",
+   "chrom": "X",
+   "intron_start": 37491108,
+   "intron_end": 37513143,
+   "last_exon": [
+    37488579,
+    37491107
+   ],
+   "c_term": "GRRKSRTGYQSV",
+   "length": 399
+  },
+  {
+   "transcript": "ENSMUST00000529688",
+   "name": "Lamp2-210",
+   "chrom": "X",
+   "intron_start": 37491159,
+   "intron_end": 37513143,
+   "last_exon": [
+    37488581,
+    37491158
+   ],
+   "c_term": "GRRKSRTGYQSV",
+   "length": 407
+  },
+  {
+   "transcript": "ENSMUST00000529689",
+   "name": "Lamp2-211",
+   "chrom": "X",
+   "intron_start": 37491159,
+   "intron_end": 37510552,
+   "last_exon": [
+    37488581,
+    37491158
+   ],
+   "c_term": "GRRKTYAGYQTL",
+   "length": 415
+  },
+  {
+   "transcript": "ENSMUST00000529690",
+   "name": "Lamp2-212",
+   "chrom": "X",
+   "intron_start": 37491050,
+   "intron_end": 37513143,
+   "last_exon": [
+    37488583,
+    37491049
+   ],
+   "c_term": "AGLGMSRTLKMD",
+   "length": 422
+  },
+  {
+   "transcript": "ENSMUST00000529691",
+   "name": "Lamp2-213",
+   "chrom": "X",
+   "intron_start": 37494449,
+   "intron_end": 37519794,
+   "last_exon": [
+    37493081,
+    37494448
+   ],
+   "c_term": "TAVQMKTTSLCP",
+   "length": 307
+  },
+  {
+   "transcript": "ENSMUST00000529693",
+   "name": "Lamp2-215",
+   "chrom": "X",
+   "intron_start": 37494449,
+   "intron_end": 37510552,
+   "last_exon": [
+    37493930,
+    37494448
+   ],
+   "c_term": "GRRKTYAGYQTL",
+   "length": 415
+  },
+  {
+   "transcript": "ENSMUST00000529694",
+   "name": "Lamp2-216",
+   "chrom": "X",
+   "intron_start": 37494280,
+   "intron_end": 37513143,
+   "last_exon": [
+    37493940,
+    37494279
+   ],
+   "c_term": "IQKNKVVLPVSV",
+   "length": 383
+  },
+  {
+   "transcript": "ENSMUST00000529695",
+   "name": "Lamp2-217",
+   "chrom": "X",
+   "intron_start": 37494449,
+   "intron_end": 37513143,
+   "last_exon": [
+    37493938,
+    37494448
+   ],
+   "c_term": "GLKRHHTGYEQF",
+   "length": 414
+  },
+  {
+   "transcript": "ENSMUST00000529696",
+   "name": "Lamp2-218",
+   "chrom": "X",
+   "intron_start": 37494449,
+   "intron_end": 37513143,
+   "last_exon": [
+    37493939,
+    37494448
+   ],
+   "c_term": "GLKRHHTGYEQF",
+   "length": 414
+  },
+  {
+   "transcript": "ENSMUST00000529699",
+   "name": "Lamp2-221",
+   "chrom": "X",
+   "intron_start": 37494449,
+   "intron_end": 37508895,
+   "last_exon": [
+    37493939,
+    37494448
+   ],
+   "c_term": "IVLLRISRLQCR",
+   "length": 383
+  },
+  {
+   "transcript": "ENSMUST00000529700",
+   "name": "Lamp2-222",
+   "chrom": "X",
+   "intron_start": 37494449,
+   "intron_end": 37500077,
+   "last_exon": [
+    37493939,
+    37494448
+   ],
+   "c_term": "IWNSKDSRASAS",
+   "length": 389
+  },
+  {
+   "transcript": "ENSMUST00000529702",
+   "name": "Lamp2-224",
+   "chrom": "X",
+   "intron_start": 37494449,
+   "intron_end": 37513143,
+   "last_exon": [
+    37493938,
+    37494448
+   ],
+   "c_term": "LCLERFRSTPLT",
+   "length": 333
+  },
+  {
+   "transcript": "ENSMUST00000529703",
+   "name": "Lamp2-225",
+   "chrom": "X",
+   "intron_start": 37494449,
+   "intron_end": 37513143,
+   "last_exon": [
+    37493938,
+    37494448
+   ],
+   "c_term": "GLKRHHTGYEQF",
+   "length": 413
+  },
+  {
+   "transcript": "ENSMUST00000529704",
+   "name": "Lamp2-226",
+   "chrom": "X",
+   "intron_start": 37510724,
+   "intron_end": 37513143,
+   "last_exon": [
+    37508380,
+    37510723
+   ],
+   "c_term": "TKGQYSTGVFAG",
+   "length": 374
+  },
+  {
+   "transcript": "ENSMUST00000529705",
+   "name": "Lamp2-227",
+   "chrom": "X",
+   "intron_start": 37510729,
+   "intron_end": 37513143,
+   "last_exon": [
+    37508382,
+    37510728
+   ],
+   "c_term": "GRRKTYAGYQTL",
+   "length": 414
+  },
+  {
+   "transcript": "ENSMUST00000529706",
+   "name": "Lamp2-228",
+   "chrom": "X",
+   "intron_start": 37510729,
+   "intron_end": 37513143,
+   "last_exon": [
+    37508382,
+    37510728
+   ],
+   "c_term": "LCLERFRSTPLT",
+   "length": 333
+  },
+  {
+   "transcript": "ENSMUST00000529708",
+   "name": "Lamp2-230",
+   "chrom": "X",
+   "intron_start": 37510729,
+   "intron_end": 37513143,
+   "last_exon": [
+    37508382,
+    37510728
+   ],
+   "c_term": "GRRKTYAGYQTL",
+   "length": 414
+  },
+  {
+   "transcript": "ENSMUST00000529709",
+   "name": "Lamp2-231",
+   "chrom": "X",
+   "intron_start": 37510729,
+   "intron_end": 37513143,
+   "last_exon": [
+    37508382,
+    37510728
+   ],
+   "c_term": "GRRKTYAGYQTL",
+   "length": 370
+  },
+  {
+   "transcript": "ENSMUST00000529711",
+   "name": "Lamp2-233",
+   "chrom": "X",
+   "intron_start": 37510729,
+   "intron_end": 37513143,
+   "last_exon": [
+    37508387,
+    37510728
+   ],
+   "c_term": "GRRKTYAGYQTL",
+   "length": 413
+  },
+  {
+   "transcript": "ENSMUST00000558585",
+   "name": "Lamp2-234",
+   "chrom": "X",
+   "intron_start": 37494443,
+   "intron_end": 37513143,
+   "last_exon": [
+    37493946,
+    37494442
+   ],
+   "c_term": "GLKRHHTGYEQF",
+   "length": 413
+  },
+  {
+   "transcript": "ENSMUST00000558586",
+   "name": "Lamp2-235",
+   "chrom": "X",
+   "intron_start": 37510729,
+   "intron_end": 37513143,
+   "last_exon": [
+    37508379,
+    37510728
+   ],
+   "c_term": "GRRKTYAGYQTL",
+   "length": 409
+  },
+  {
+   "transcript": "ENSMUST00000558587",
+   "name": "Lamp2-236",
+   "chrom": "X",
+   "intron_start": 37510663,
+   "intron_end": 37513143,
+   "last_exon": [
+    37510531,
+    37510662
+   ],
+   "c_term": "GRRKTYAGYQTL",
+   "length": 393
+  },
+  {
+   "transcript": "ENSMUST00000580470",
+   "name": "Lamp2-237",
+   "chrom": "X",
+   "intron_start": 37541200,
+   "intron_end": 37544182,
+   "last_exon": [
+    37540935,
+    37541199
+   ],
+   "c_term": "IFLFLDTGQKYP",
+   "length": 25
+  },
+  {
+   "transcript": "ENSMUST00000584906",
+   "name": "Lamp2-238",
+   "chrom": "X",
+   "intron_start": 37541200,
+   "intron_end": 37544182,
+   "last_exon": [
+    37540932,
+    37541199
+   ],
+   "c_term": "IPLDAKAGELPR",
+   "length": 36
+  }
+ ]
+}
