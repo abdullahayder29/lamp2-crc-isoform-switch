@@ -1,5 +1,7 @@
 # LAMP2 isoform switching in colorectal cancer
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24846457.svg)](https://doi.org/10.5281/zenodo.24846457)
+
 Code and result tables for the manuscript:
 
 > **Colorectal cancer shifts LAMP2 away from the chaperone-mediated autophagy receptor: a WNT-linked isoform switch hidden from isoform-blind analyses**
@@ -7,7 +9,7 @@ Code and result tables for the manuscript:
 
 All analyses are computational and use public data only (TCGA, GTEx, GEO, PRIDE, recount3/Snaptron). No CMA flux or protein measurements were made.
 
-**Cite:** please cite the Zenodo record for this repository (DOI added after the first release) and the manuscript once published. See `CITATION.cff`.
+**Cite:** please cite the Zenodo record for this repository, [doi:10.5281/zenodo.24846457](https://doi.org/10.5281/zenodo.24846457), and the manuscript once published. See `CITATION.cff`.
 
 **Licence:** code MIT (`LICENSE`); result tables and figures CC BY 4.0.
 

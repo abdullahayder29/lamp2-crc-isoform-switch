@@ -7,6 +7,8 @@ authors:
     orcid: "https://orcid.org/0009-0000-9003-7840"
     affiliation: "Department of Biology, College of Sciences, Salahaddin University-Erbil, Erbil, Iraq"
 license: MIT
+doi: "10.5281/zenodo.24846457"
+version: "1.0"
 repository-code: "https://github.com/abdullahayder29/lamp2-crc-isoform-switch"
 keywords:
   - chaperone-mediated autophagy
